@@ -1,0 +1,277 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #000;
+  background-color: #fff;
+}
+
+/* Secondary Top Bar */
+.secondary-top-bar {
+  background-color: #641320;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  font-size: 16px;
+}
+
+.secondary-top-bar a {
+  color: #fff;
+  margin-left: 15px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.secondary-top-bar a:hover {
+  color: #e67e22;
+}
+
+/* Navbar */
+.main-navbar {
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 15px 30px;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 70px;
+  width: auto;
+}
+
+.logo-text h2 {
+  font-size: 26px;
+  color: #641320;
+  font-weight: 800;
+  margin: 0;
+}
+.logo-text p {
+  font-size: 14px;
+  line-height: 1.2;
+  margin: 0;
+  color: #000;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background-color: #641320;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: #641320;
+}
+
+/* Hero Section */
+.about-hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f9f9f9;
+}
+.about-hero h1 {
+  color: #641320;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.about-hero p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.hero-btn {
+  background-color: #641320;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  margin-top: 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.hero-btn:hover {
+  background-color: #4a0e18;
+}
+
+/* Vice Chancellor Section */
+.vc-section {
+  padding: 60px 50px;
+}
+.vc-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.vc-container img {
+  width: 350px;
+  border-radius: 8px;
+}
+.vc-text h2 {
+  color: #000;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+.vc-text p {
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 20px;
+}
+.vc-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.vc-btn {
+  background-color: #641320;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.vc-btn:hover {
+  background-color: #4a0e18;
+}
+.link {
+  color: #641320;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Vibrant Campus */
+.vibrant-campus {
+  background-color: #13294B;
+  color: #fff;
+  padding: 70px 40px;
+}
+.vibrant-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.vibrant-text {
+  max-width: 50%;
+}
+.vibrant-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+.vibrant-text p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+.vibrant-text ul {
+  margin-bottom: 20px;
+  list-style: disc;
+  padding-left: 20px;
+}
+.vcampus-btn {
+  background-color: #fff;
+  color: #13294B;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.vcampus-btn:hover {
+  background-color: #e6e6e6;
+}
+.vibrant-img img {
+  width: 420px;
+  border-radius: 8px;
+}
+
+/* Achievements */
+.achievements {
+  padding: 70px 40px;
+}
+.ach-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ach-img img {
+  width: 400px;
+  border-radius: 8px;
+}
+.ach-text h2 {
+  color: #000;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+.ach-text ul {
+  margin-bottom: 15px;
+  list-style: disc;
+  padding-left: 20px;
+  color: #333;
+}
+.ach-text a {
+  color: #641320;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .vibrant-text,
+  .ach-text {
+    max-width: 100%;
+  }
+  .vibrant-content,
+  .ach-container {
+    flex-direction: column;
+  }
+  .vc-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .vc-container img {
+    width: 100%;
+    max-width: 350px;
+  }
+} */

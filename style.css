@@ -1,0 +1,607 @@
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Top Info Bar */
+.top-bar {
+  background-color: var(--navbar-bg);
+  color: var(--text-light);
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 20px;
+  font-size: 20px;
+}
+
+.top-bar a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.right-info span {
+  margin-left: 15px;
+}
+
+/* Main Navbar */
+.main-navbar {
+  background-color: var(--navbar-bg);
+  color: var(--text-light);
+  padding: 12px 20px;
+  position: static;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;        
+  gap: 12px;                   
+}
+
+.logo img {
+  height: 70px;               
+  width: auto;
+  display: block;
+  margin-left: 20px;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo-text h2 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #641320;             
+  margin: 0;
+}
+
+.logo-text p {
+  font-size: 14px;
+  color: #000;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  font-size: 20px;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  
+}
+
+.nav-links a {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.9s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #641320; 
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #641320;
+}
+
+.admission-btn {
+  /* border: none; */
+  border: 1px solid black;
+  padding: 30px 28px;
+  background-color: #fff; 
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+     display: flex;
+  align-items: center;
+  gap: 6px; 
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.admission-btn:hover {
+  background-color: #641320;
+  color: #ffffff;
+  transform: translateY(-2px); 
+}
+
+.arrow-up {
+  font-size: 12px;
+  display: inline-block;
+  transform: translateY(-2px); 
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .admission-btn {
+    margin-top: 10px;
+  }
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 20px;
+}
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+
+.search-container {
+  position: relative;
+}
+
+
+.search-input {
+  padding: 8px 16px;
+  padding-left: 40px;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  font-size: 14px;
+  width: 160px;
+  transition: border 0.3s, box-shadow 0.1s;
+}
+
+.search-input:focus {
+  border-color: #641320;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+/* Icon styling */
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 18px;
+  pointer-events: none;
+}
+/* Secondary Top Bar */
+.secondary-top-bar {
+  background-color: #641320;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px;
+  font-size: 18px; 
+  border-bottom: 1px solid #ddd; 
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.secondary-top-bar a {
+  color:#ffffff;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.secondary-top-bar a:hover {
+  color:#e67e22; 
+}
+
+.secondary-left span {
+  margin-right: 15px;
+  display: inline-block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .secondary-top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 6px 15px;
+    font-size: 12px;
+  }
+
+  .secondary-right a {
+    margin-left: 0;
+    margin-right: 10px;
+  }
+}
+/* main css */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fdfdfd;
+  padding: 60px 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 50%;
+  z-index: 2;
+}
+
+/* Static Background Image */
+.hero-image {
+  background: url("Mehren.jpg");
+  background-repeat:  no-repeat;
+  background-image:  center/cover;
+  width: 50%;
+  height: 500px;
+  border-radius: 4px;
+}
+
+/* Text Styling */
+.tagline {
+  color: #641320;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s ease forwards 0.2s;
+  }
+
+.headline {
+  font-size: 50px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s ease forwards 0.6s;
+}
+
+.highlight {
+  position: relative;
+  color: #641320;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s ease forwards 1.2s; /* fade in same time as underline */
+}
+
+.highlight::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: #641320;
+  animation: underline 1s ease forwards 1.2s; /* start same time as text */
+}
+
+/* Apply Button */
+.apply-btn {
+  margin-top: 24px;
+  background-color: #641320;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s ease forwards 1.8s;
+}
+
+.apply-btn:hover {
+  border: 1px solid black;
+  color: black;
+  background-color: #ffffff;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes underline {
+  to {
+    width: 100%;
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero-image {
+    width: 150%;
+    height: 400px;
+    /* margin-top: 20px; */
+    margin-bottom: 20px;
+  }
+}
+
+.extra-buttons {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+ .extra-btn {
+  background-color: #ffffff;
+  /* color: white; */
+  border: 1px solid black;
+  padding: 12px 28px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s ease, color 0.3s ease, border 0.3s ease;
+} 
+
+ .extra-btn:hover{
+  background-color: #641320;
+  color: white;
+  border: 1px solid black;
+ }
+
+ /* about css  */
+
+/* About Page Hero Section */
+.about-hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("Mehren.jpg") center/cover no-repeat; /* replace image name */
+  color: #ffffff;
+  text-align: center;
+  padding: 120px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.about-hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+.about-hero p {
+  max-width: 800px;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 auto 30px auto;
+}
+
+.about-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #ffffff;
+  color: #641320;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.about-btn:hover {
+  background-color: #641320;
+  color: #ffffff;
+}
+
+
+/* Vice Chancellor Section */
+.vc-section {
+  padding: 60px 50px;
+}
+.vc-container {
+  display: flex;
+  flex-direction: row-reverse; /* image on right, text on left */
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.vc-container img {
+  width: 380px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.vc-text {
+  flex: 1;
+  min-width: 300px;
+}
+  @media (max-width: 900px) {
+  .vc-container {
+    flex-direction: column; /* stack for mobile */
+    text-align: center;
+  }
+}
+
+.vc-text h2 {
+  color: #000;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+.vc-text p {
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 20px;
+}
+.vc-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.vc-btn {
+  background-color: #641320;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.vc-btn:hover {
+  background-color: #4a0e18;
+}
+.link {
+  color: #641320;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Vibrant Campus */
+.vibrant-campus {
+  background-color: #13294B;
+  color: #fff;
+  padding: 60px 30px;
+}
+.vibrant-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.vibrant-text {
+  max-width: 50%;
+}
+.vibrant-text h2 {
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+.vibrant-text p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+.vibrant-text ul {
+  margin-bottom: 20px;
+  list-style: disc;
+  padding-left: 20px;
+}
+.vcampus-btn {
+  background-color: #fff;
+  color: #13294B;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.vcampus-btn:hover {
+  background-color: #e6e6e6;
+}
+.vibrant-img img {
+  width: 420px;
+  border-radius: 8px;
+}
+
+/* Achievements */
+.achievements {
+  padding: 70px 40px;
+}
+.ach-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ach-img img {
+  width: 400px;
+  border-radius: 8px;
+}
+.ach-text h2 {
+  color: #000;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+.ach-text ul {
+  margin-bottom: 15px;
+  list-style: disc;
+  padding-left: 20px;
+  color: #333;
+}
+.ach-text a {
+  color: #641320;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px)   {
+  .vibrant-text,
+  .ach-text {
+    max-width: 100%;
+  }
+  .vibrant-content,
+  .ach-container {
+    flex-direction: column;
+  }
+  .vc-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .vc-container img {
+    width: 100%;
+    max-width: 350px;
+  }
+}
